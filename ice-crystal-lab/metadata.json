@@ -1,0 +1,7 @@
+{
+  "name": "Ice Crystal Lab",
+  "description": "An interactive, algorithmic snowflake generator with advanced gesture controls and AR capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
